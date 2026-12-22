@@ -49,7 +49,7 @@
 ## ⚡ Quick Start: 1-Click Web Installer
 No compile tools, command lines, or IDEs required. Flash directly from your web browser:
 
-<a href="https://quadever-launcher.onrender.com/flasher" target="_blank">
+<a href="https://quadever-launcher.vercel.app/flasher" target="_blank">
   <img src="https://img.shields.io/badge/Launch%20Web%20Store%20%26%20Flasher-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Web Store" height="42">
 </a>
 
@@ -70,6 +70,18 @@ To support the entire CYD developer community, QuadEver Launcher is distributed 
 * **Target Hardware:** Modded/Upgraded CYD boards (16MB Flash upgrade chip + PSRAM enabled).
 * **Partition Size:** Expanded 6MB partition slot for Launcher and 6MB slot for User Applications
 * **Performance:** Leverages external PSRAM for faster store catalog caching, smoother screen rendering, and loading large firmware binaries (like custom CYD games, Bruce, or Marauder).
+
+### ⬇️ Direct `.bin` Downloads (V1.7.0)
+Prefer manual flashing with `esptool` or ESP Flash Download Tool? Grab the compiled binaries directly from the [V1.7.0 Release](https://github.com/samiralam5755/QuadEver-Launcher/releases/tag/V1.7.0):
+
+| Offset | 4MB Stock CYD (No PSRAM) | 16MB Upgraded CYD (PSRAM) |
+| :--- | :--- | :--- |
+| `0x1000` | [QuadEver.Launcher.bootloader.4Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.bootloader.4Mb.bin) | [QuadEver.Launcher.bootloader.16Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.bootloader.16Mb.bin) |
+| `0x8000` | [QuadEver.Launcher.partitions.4Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.partitions.4Mb.bin) | [QuadEver.Launcher.partitions.16Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.partitions.16Mb.bin) |
+| `0xE000` | [boot_app0.4Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/boot_app0.4Mb.bin) | [boot_app0.16Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/boot_app0.16Mb.bin) |
+| `0x10000` | [QuadEver.Launcher.4Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.4Mb.bin) | [QuadEver.Launcher.16Mb.bin](https://github.com/samiralam5755/QuadEver-Launcher/releases/download/V1.7.0/QuadEver.Launcher.16Mb.bin) |
+
+*Flash mode: `DIO` | Flash frequency: `80MHz` | Flash size: `4MB` (for 4Mb files) or `16MB` (for 16Mb files).*
 
 ---
 
@@ -105,7 +117,7 @@ To support the entire CYD developer community, QuadEver Launcher is distributed 
 
 ## 🌐 Web Store & Flasher Features
 
-[![Launch Web Installer](https://img.shields.io/badge/Launch-Web%20Store%20%26%20Flasher-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://quadever-launcher.onrender.com/)
+[![Launch Web Installer](https://img.shields.io/badge/Launch-Web%20Store%20%26%20Flasher-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://quadever-launcher.vercel.app/)
 The companion website provides an all-in-one desktop/mobile dashboard for your CYD board:
 
 * **Browser-Based Flasher:** Connect your CYD via a micro-USB/USB-C cable, choose a firmware, click install, and flash the launcher directly via WebSerial.
